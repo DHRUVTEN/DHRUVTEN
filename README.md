@@ -18,9 +18,17 @@ You can type or speak a request. If the task depends on what’s on screen, **Re
 
 I built a menu that lets diners add dishes, change quantities and see the total as they go. The checkout uses that total to generate a UPI payment link.
 
+### [Restaurant Orders](https://github.com/DHRUVTEN/restaurant-orders) · Order notifications
+
+I built an Express API that accepts orders at `POST /order` and emails the details using Nodemailer.
+
 ### [CoreCraft](https://github.com/DHRUVTEN/CoreCraft) · Fitness coaching
 
 I put my training story and coaching plans on one page so visitors can compare options and start a WhatsApp conversation with a prefilled message.
+
+## JavaScript practice
+
+[JavaScript calculator](https://github.com/DHRUVTEN/test_project) is a browser exercise that reads two integers and displays the result of addition, subtraction, multiplication or division.
 
 ## Tools I use
 
